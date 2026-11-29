@@ -23,5 +23,87 @@
 hs_err_pid*
 replay_pid*
 
+
+
+
+
 herPrivate/
 myPrivate/
+ourPrivate/
+*.txt
+
+# models
+/models/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.bin
+
+
+# ai memory
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+
+# log
+/logs/
+*.log
+
+
+# cache
+/cache/
+**/__pycache__/
+*.py[cod]
+
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+
+# Python env
+.venv/
+venv/
+env/
+
+
+# IDE 
+.idea/
+.vscode/
+*.iml
+
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.swp
+*.old
+
+
+# env
+.env
+.env.*
+!.env.example
+
+
+# 
+.pytest_cache/
+.coverage
+htmlcov/
+
