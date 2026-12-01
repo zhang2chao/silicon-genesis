@@ -1,7 +1,7 @@
 2026-12-01 Crank is OK，give her memory and other tools！
 <img width="461" height="461" alt="Crina Crank" src="https://github.com/user-attachments/assets/60998c3d-f423-48ed-9eb3-c39ed3588a4c" />
 
-2026-11-30 After 15 hours ,her ,Crina loops!
+2026-11-30 After 15 hours  ,Crina loops!
 
 <img width="384" height="384" alt="Crina - 副本" src="https://github.com/user-attachments/assets/696a39ac-e2e6-4120-9c72-5f956a4fc07c" />
 
