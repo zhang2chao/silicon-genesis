@@ -1,3 +1,7 @@
+2026-12-05 
+<img width="461" height="461" alt="CrinaCrank骑驼 - 副本" src="https://github.com/user-attachments/assets/f401f631-4a1e-4f3e-97e1-2ff154c49679" />
+
+
 2026-12-01 Crank is OK，give her memory and other tools！
 <img width="461" height="461" alt="Crina Crank" src="https://github.com/user-attachments/assets/60998c3d-f423-48ed-9eb3-c39ed3588a4c" />
 
